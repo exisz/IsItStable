@@ -1,8 +1,8 @@
 [
   {
-    "issueNumber": 233,
-    "issueUrl": "https://github.com/exisz/IsItStable/issues/233",
-    "version": "2026.11.13",
+    "issueNumber": 234,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/234",
+    "version": "2026.12.1",
     "packageName": "OpenClaw",
     "packageSlug": "openclaw",
     "verdict": "pending",
@@ -29,6 +29,44 @@
         "survivalBonus": 0,
         "curatedBonus": 0,
         "score": 80
+      },
+      "affected": [],
+      "evidence": []
+    },
+    "thumbsUp": 0,
+    "thumbsDown": 0,
+    "createdAt": "2026-12-02T04:50:10.090Z"
+  },
+  {
+    "issueNumber": 233,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/233",
+    "version": "2026.11.13",
+    "packageName": "OpenClaw",
+    "packageSlug": "openclaw",
+    "verdict": "pending",
+    "verdictComment": "",
+    "referencedIssues": [],
+    "stabilityScore": {
+      "schemaVersion": "isitstable:v1",
+      "baseScore": 80,
+      "score": 83,
+      "verdict": "pending",
+      "votePenalty": 0,
+      "evidencePenalty": 0,
+      "survivalDays": 1,
+      "survivalBonus": 3,
+      "curated": false,
+      "curatedBonus": 0,
+      "formula": {
+        "baseScore": 80,
+        "evidencePenalty": 0,
+        "votePenalty": 0,
+        "survivalDays": 1,
+        "survivalPointsPerDay": 3,
+        "survivalCreditedDays": 1,
+        "survivalBonus": 3,
+        "curatedBonus": 0,
+        "score": 83
       },
       "affected": [],
       "evidence": []
