@@ -15,6 +15,49 @@
       "stabilityScore": {
         "schemaVersion": "isitstable:v1",
         "baseScore": 80,
+        "score": 83,
+        "verdict": "pending",
+        "votePenalty": 0,
+        "evidencePenalty": 0,
+        "survivalDays": 1,
+        "survivalBonus": 3,
+        "curated": false,
+        "curatedBonus": 0,
+        "formula": {
+          "baseScore": 80,
+          "evidencePenalty": 0,
+          "votePenalty": 0,
+          "survivalDays": 1,
+          "survivalPointsPerDay": 3,
+          "survivalCreditedDays": 1,
+          "survivalBonus": 3,
+          "curatedBonus": 0,
+          "score": 83
+        },
+        "affected": [],
+        "evidence": []
+      },
+      "thumbsUp": 0,
+      "thumbsDown": 0,
+      "createdAt": "2026-12-02T04:50:10.090Z"
+    }
+  },
+  {
+    "name": "hermes-agent",
+    "slug": "hermes-agent",
+    "displayName": "Hermes Agent",
+    "latestVersion": {
+      "issueNumber": 235,
+      "issueUrl": "https://github.com/exisz/IsItStable/issues/235",
+      "version": "0.23.6",
+      "packageName": "Hermes Agent",
+      "packageSlug": "hermes-agent",
+      "verdict": "pending",
+      "verdictComment": "",
+      "referencedIssues": [],
+      "stabilityScore": {
+        "schemaVersion": "isitstable:v1",
+        "baseScore": 80,
         "score": 80,
         "verdict": "pending",
         "votePenalty": 0,
@@ -39,50 +82,7 @@
       },
       "thumbsUp": 0,
       "thumbsDown": 0,
-      "createdAt": "2026-12-02T04:50:10.090Z"
-    }
-  },
-  {
-    "name": "hermes-agent",
-    "slug": "hermes-agent",
-    "displayName": "Hermes Agent",
-    "latestVersion": {
-      "issueNumber": 231,
-      "issueUrl": "https://github.com/exisz/IsItStable/issues/231",
-      "version": "0.23.5",
-      "packageName": "Hermes Agent",
-      "packageSlug": "hermes-agent",
-      "verdict": "pending",
-      "verdictComment": "",
-      "referencedIssues": [],
-      "stabilityScore": {
-        "schemaVersion": "isitstable:v1",
-        "baseScore": 80,
-        "score": 92,
-        "verdict": "pending",
-        "votePenalty": 0,
-        "evidencePenalty": 0,
-        "survivalDays": 4,
-        "survivalBonus": 12,
-        "curated": false,
-        "curatedBonus": 0,
-        "formula": {
-          "baseScore": 80,
-          "evidencePenalty": 0,
-          "votePenalty": 0,
-          "survivalDays": 4,
-          "survivalPointsPerDay": 3,
-          "survivalCreditedDays": 4,
-          "survivalBonus": 12,
-          "curatedBonus": 0,
-          "score": 92
-        },
-        "affected": [],
-        "evidence": []
-      },
-      "thumbsUp": 0,
-      "thumbsDown": 0,
-      "createdAt": "2026-11-28T10:32:02.539Z"
+      "createdAt": "2026-12-02T14:58:37.756Z"
     }
   }
 ]
