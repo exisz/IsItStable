@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T11:27:05.992Z",
+  "generatedAt": "2026-12-08T22:44:39.532Z",
   "source": "github-graphql:repository.issues:title-only",
   "repo": "exisz/IsItStable",
   "versions": [
@@ -1267,6 +1267,21 @@
       "url": "https://github.com/exisz/IsItStable/issues/235",
       "createdAt": "2026-12-03T05:50:20Z",
       "updatedAt": "2026-12-03T05:50:20Z"
+    },
+    {
+      "version": "1.0.0",
+      "packageName": "Hermes Agent",
+      "packageSlug": "hermes-agent",
+      "labels": [
+        "version",
+        "pkg:hermes-agent"
+      ],
+      "issueNumber": 241,
+      "title": "[v1.0.0] [Hermes Agent] Is it stable?",
+      "state": "open",
+      "url": "https://github.com/exisz/IsItStable/issues/241",
+      "createdAt": "2026-12-08T22:44:37Z",
+      "updatedAt": "2026-12-08T22:44:37Z"
     },
     {
       "version": "0.0.1",
