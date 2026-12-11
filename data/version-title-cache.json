@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T10:56:06.230Z",
+  "generatedAt": "2026-12-11T03:59:58.152Z",
   "source": "github-graphql:repository.issues:title-only",
   "repo": "exisz/IsItStable",
   "versions": [
@@ -1282,6 +1282,21 @@
       "url": "https://github.com/exisz/IsItStable/issues/241",
       "createdAt": "2026-12-08T22:44:37Z",
       "updatedAt": "2026-12-08T22:44:37Z"
+    },
+    {
+      "version": "1.0.1",
+      "packageName": "Hermes Agent",
+      "packageSlug": "hermes-agent",
+      "labels": [
+        "version",
+        "pkg:hermes-agent"
+      ],
+      "issueNumber": 245,
+      "title": "[v1.0.1] [Hermes Agent] Is it stable?",
+      "state": "open",
+      "url": "https://github.com/exisz/IsItStable/issues/245",
+      "createdAt": "2026-12-11T03:59:56Z",
+      "updatedAt": "2026-12-11T03:59:56Z"
     },
     {
       "version": "0.0.1",
@@ -4569,6 +4584,21 @@
       "url": "https://github.com/exisz/IsItStable/issues/243",
       "createdAt": "2026-12-10T10:56:03Z",
       "updatedAt": "2026-12-10T10:56:03Z"
+    },
+    {
+      "version": "2026.12.8",
+      "packageName": "OpenClaw",
+      "packageSlug": "openclaw",
+      "labels": [
+        "version",
+        "pkg:openclaw"
+      ],
+      "issueNumber": 244,
+      "title": "[v2026.12.8] [OpenClaw] Is it stable?",
+      "state": "open",
+      "url": "https://github.com/exisz/IsItStable/issues/244",
+      "createdAt": "2026-12-11T03:59:54Z",
+      "updatedAt": "2026-12-11T03:59:54Z"
     }
   ],
   "duplicates": {
