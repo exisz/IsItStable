@@ -4,9 +4,9 @@
     "slug": "openclaw",
     "displayName": "OpenClaw",
     "latestVersion": {
-      "issueNumber": 257,
-      "issueUrl": "https://github.com/exisz/IsItStable/issues/257",
-      "version": "2026.12.14",
+      "issueNumber": 258,
+      "issueUrl": "https://github.com/exisz/IsItStable/issues/258",
+      "version": "2026.12.15",
       "packageName": "OpenClaw",
       "packageSlug": "openclaw",
       "verdict": "pending",
@@ -39,7 +39,7 @@
       },
       "thumbsUp": 0,
       "thumbsDown": 0,
-      "createdAt": "2026-12-17T07:31:46.623Z"
+      "createdAt": "2026-12-18T08:32:42.178Z"
     }
   },
   {
@@ -47,9 +47,9 @@
     "slug": "hermes-agent",
     "displayName": "Hermes Agent",
     "latestVersion": {
-      "issueNumber": 256,
-      "issueUrl": "https://github.com/exisz/IsItStable/issues/256",
-      "version": "1.0.6",
+      "issueNumber": 259,
+      "issueUrl": "https://github.com/exisz/IsItStable/issues/259",
+      "version": "1.0.7",
       "packageName": "Hermes Agent",
       "packageSlug": "hermes-agent",
       "verdict": "pending",
@@ -82,7 +82,7 @@
       },
       "thumbsUp": 0,
       "thumbsDown": 0,
-      "createdAt": "2026-12-17T10:07:12.032Z"
+      "createdAt": "2026-12-18T07:05:25Z"
     }
   }
 ]

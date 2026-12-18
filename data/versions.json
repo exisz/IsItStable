@@ -1,8 +1,8 @@
 [
   {
-    "issueNumber": 257,
-    "issueUrl": "https://github.com/exisz/IsItStable/issues/257",
-    "version": "2026.12.14",
+    "issueNumber": 258,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/258",
+    "version": "2026.12.15",
     "packageName": "OpenClaw",
     "packageSlug": "openclaw",
     "verdict": "pending",
@@ -29,6 +29,44 @@
         "survivalBonus": 0,
         "curatedBonus": 0,
         "score": 80
+      },
+      "affected": [],
+      "evidence": []
+    },
+    "thumbsUp": 0,
+    "thumbsDown": 0,
+    "createdAt": "2026-12-18T08:32:42.178Z"
+  },
+  {
+    "issueNumber": 257,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/257",
+    "version": "2026.12.14",
+    "packageName": "OpenClaw",
+    "packageSlug": "openclaw",
+    "verdict": "pending",
+    "verdictComment": "",
+    "referencedIssues": [],
+    "stabilityScore": {
+      "schemaVersion": "isitstable:v1",
+      "baseScore": 80,
+      "score": 83,
+      "verdict": "pending",
+      "votePenalty": 0,
+      "evidencePenalty": 0,
+      "survivalDays": 1,
+      "survivalBonus": 3,
+      "curated": false,
+      "curatedBonus": 0,
+      "formula": {
+        "baseScore": 80,
+        "evidencePenalty": 0,
+        "votePenalty": 0,
+        "survivalDays": 1,
+        "survivalPointsPerDay": 3,
+        "survivalCreditedDays": 1,
+        "survivalBonus": 3,
+        "curatedBonus": 0,
+        "score": 83
       },
       "affected": [],
       "evidence": []
@@ -23468,6 +23506,44 @@
     "thumbsUp": 9,
     "thumbsDown": 0,
     "createdAt": "2026-04-24T16:30:05.632Z"
+  },
+  {
+    "issueNumber": 259,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/259",
+    "version": "1.0.7",
+    "packageName": "Hermes Agent",
+    "packageSlug": "hermes-agent",
+    "verdict": "pending",
+    "verdictComment": "",
+    "referencedIssues": [],
+    "stabilityScore": {
+      "schemaVersion": "isitstable:v1",
+      "baseScore": 80,
+      "score": 80,
+      "verdict": "pending",
+      "votePenalty": 0,
+      "evidencePenalty": 0,
+      "survivalDays": 0,
+      "survivalBonus": 0,
+      "curated": false,
+      "curatedBonus": 0,
+      "formula": {
+        "baseScore": 80,
+        "evidencePenalty": 0,
+        "votePenalty": 0,
+        "survivalDays": 0,
+        "survivalPointsPerDay": 3,
+        "survivalCreditedDays": 0,
+        "survivalBonus": 0,
+        "curatedBonus": 0,
+        "score": 80
+      },
+      "affected": [],
+      "evidence": []
+    },
+    "thumbsUp": 0,
+    "thumbsDown": 0,
+    "createdAt": "2026-12-18T07:05:25Z"
   },
   {
     "issueNumber": 256,
