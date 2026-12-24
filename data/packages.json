@@ -47,9 +47,9 @@
     "slug": "hermes-agent",
     "displayName": "Hermes Agent",
     "latestVersion": {
-      "issueNumber": 266,
-      "issueUrl": "https://github.com/exisz/IsItStable/issues/266",
-      "version": "1.1.0",
+      "issueNumber": 268,
+      "issueUrl": "https://github.com/exisz/IsItStable/issues/268",
+      "version": "1.1.1",
       "packageName": "Hermes Agent",
       "packageSlug": "hermes-agent",
       "verdict": "pending",
@@ -82,7 +82,7 @@
       },
       "thumbsUp": 0,
       "thumbsDown": 0,
-      "createdAt": "2026-12-24T10:34:25.652Z"
+      "createdAt": "2026-12-24T20:49:16Z"
     }
   }
 ]
