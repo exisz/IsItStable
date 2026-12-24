@@ -1,8 +1,8 @@
 [
   {
-    "issueNumber": 264,
-    "issueUrl": "https://github.com/exisz/IsItStable/issues/264",
-    "version": "2026.12.18",
+    "issueNumber": 265,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/265",
+    "version": "2026.12.19",
     "packageName": "OpenClaw",
     "packageSlug": "openclaw",
     "verdict": "pending",
@@ -29,6 +29,44 @@
         "survivalBonus": 0,
         "curatedBonus": 0,
         "score": 80
+      },
+      "affected": [],
+      "evidence": []
+    },
+    "thumbsUp": 0,
+    "thumbsDown": 0,
+    "createdAt": "2026-12-23T23:33:40.180Z"
+  },
+  {
+    "issueNumber": 264,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/264",
+    "version": "2026.12.18",
+    "packageName": "OpenClaw",
+    "packageSlug": "openclaw",
+    "verdict": "pending",
+    "verdictComment": "",
+    "referencedIssues": [],
+    "stabilityScore": {
+      "schemaVersion": "isitstable:v1",
+      "baseScore": 80,
+      "score": 83,
+      "verdict": "pending",
+      "votePenalty": 0,
+      "evidencePenalty": 0,
+      "survivalDays": 1,
+      "survivalBonus": 3,
+      "curated": false,
+      "curatedBonus": 0,
+      "formula": {
+        "baseScore": 80,
+        "evidencePenalty": 0,
+        "votePenalty": 0,
+        "survivalDays": 1,
+        "survivalPointsPerDay": 3,
+        "survivalCreditedDays": 1,
+        "survivalBonus": 3,
+        "curatedBonus": 0,
+        "score": 83
       },
       "affected": [],
       "evidence": []
@@ -23660,6 +23698,44 @@
     "createdAt": "2026-04-24T16:30:05.632Z"
   },
   {
+    "issueNumber": 266,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/266",
+    "version": "1.1.0",
+    "packageName": "Hermes Agent",
+    "packageSlug": "hermes-agent",
+    "verdict": "pending",
+    "verdictComment": "",
+    "referencedIssues": [],
+    "stabilityScore": {
+      "schemaVersion": "isitstable:v1",
+      "baseScore": 80,
+      "score": 80,
+      "verdict": "pending",
+      "votePenalty": 0,
+      "evidencePenalty": 0,
+      "survivalDays": 0,
+      "survivalBonus": 0,
+      "curated": false,
+      "curatedBonus": 0,
+      "formula": {
+        "baseScore": 80,
+        "evidencePenalty": 0,
+        "votePenalty": 0,
+        "survivalDays": 0,
+        "survivalPointsPerDay": 3,
+        "survivalCreditedDays": 0,
+        "survivalBonus": 0,
+        "curatedBonus": 0,
+        "score": 80
+      },
+      "affected": [],
+      "evidence": []
+    },
+    "thumbsUp": 0,
+    "thumbsDown": 0,
+    "createdAt": "2026-12-23T20:36:48Z"
+  },
+  {
     "issueNumber": 261,
     "issueUrl": "https://github.com/exisz/IsItStable/issues/261",
     "version": "1.0.8",
@@ -23671,24 +23747,24 @@
     "stabilityScore": {
       "schemaVersion": "isitstable:v1",
       "baseScore": 80,
-      "score": 86,
+      "score": 89,
       "verdict": "pending",
       "votePenalty": 0,
       "evidencePenalty": 0,
-      "survivalDays": 2,
-      "survivalBonus": 6,
+      "survivalDays": 3,
+      "survivalBonus": 9,
       "curated": false,
       "curatedBonus": 0,
       "formula": {
         "baseScore": 80,
         "evidencePenalty": 0,
         "votePenalty": 0,
-        "survivalDays": 2,
+        "survivalDays": 3,
         "survivalPointsPerDay": 3,
-        "survivalCreditedDays": 2,
-        "survivalBonus": 6,
+        "survivalCreditedDays": 3,
+        "survivalBonus": 9,
         "curatedBonus": 0,
-        "score": 86
+        "score": 89
       },
       "affected": [],
       "evidence": []
