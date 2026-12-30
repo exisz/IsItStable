@@ -1,5 +1,43 @@
 [
   {
+    "issueNumber": 274,
+    "issueUrl": "https://github.com/exisz/IsItStable/issues/274",
+    "version": "2026.12.24",
+    "packageName": "OpenClaw",
+    "packageSlug": "openclaw",
+    "verdict": "pending",
+    "verdictComment": "",
+    "referencedIssues": [],
+    "stabilityScore": {
+      "schemaVersion": "isitstable:v1",
+      "baseScore": 80,
+      "score": 80,
+      "verdict": "pending",
+      "votePenalty": 0,
+      "evidencePenalty": 0,
+      "survivalDays": 0,
+      "survivalBonus": 0,
+      "curated": false,
+      "curatedBonus": 0,
+      "formula": {
+        "baseScore": 80,
+        "evidencePenalty": 0,
+        "votePenalty": 0,
+        "survivalDays": 0,
+        "survivalPointsPerDay": 3,
+        "survivalCreditedDays": 0,
+        "survivalBonus": 0,
+        "curatedBonus": 0,
+        "score": 80
+      },
+      "affected": [],
+      "evidence": []
+    },
+    "thumbsUp": 0,
+    "thumbsDown": 0,
+    "createdAt": "2026-12-30T03:43:56.468Z"
+  },
+  {
     "issueNumber": 273,
     "issueUrl": "https://github.com/exisz/IsItStable/issues/273",
     "version": "2026.12.23",
@@ -5434,8 +5472,7 @@
       {
         "repo": "openclaw/openclaw",
         "number": 100677,
-        "url": "https://redirect.github.com/openclaw/openclaw/issues/100677",
-        "title": "Compaction crash: late compaction count reconcile failed - TypeError: reconcile is not a function (2026.6.11)"
+        "url": "https://redirect.github.com/openclaw/openclaw/issues/100677"
       },
       {
         "repo": "openclaw/openclaw",
@@ -5452,8 +5489,7 @@
       {
         "repo": "openclaw/openclaw",
         "number": 100941,
-        "url": "https://redirect.github.com/openclaw/openclaw/issues/100941",
-        "title": "Gateway drops concurrent in-process tool-to-gateway WebSocket connections (1006) under parallel tool fan-out; misleading Gateway-crashed error (2026.6.11)"
+        "url": "https://redirect.github.com/openclaw/openclaw/issues/100941"
       },
       {
         "repo": "openclaw/openclaw",
