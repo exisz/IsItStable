@@ -4,9 +4,9 @@
     "slug": "openclaw",
     "displayName": "OpenClaw",
     "latestVersion": {
-      "issueNumber": 276,
-      "issueUrl": "https://github.com/exisz/IsItStable/issues/276",
-      "version": "2026.12.25",
+      "issueNumber": 277,
+      "issueUrl": "https://github.com/exisz/IsItStable/issues/277",
+      "version": "2026.12.26",
       "packageName": "OpenClaw",
       "packageSlug": "openclaw",
       "verdict": "pending",
@@ -39,7 +39,7 @@
       },
       "thumbsUp": 0,
       "thumbsDown": 0,
-      "createdAt": "2026-12-31T12:31:54.933Z"
+      "createdAt": "2027-01-01T05:44:09.264Z"
     }
   },
   {
