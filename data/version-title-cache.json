@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T03:22:55.501Z",
+  "generatedAt": "2027-01-01T11:57:11.337Z",
   "source": "github-graphql:repository.issues:title-only",
   "repo": "exisz/IsItStable",
   "versions": [
@@ -5064,6 +5064,21 @@
       "url": "https://github.com/exisz/IsItStable/issues/276",
       "createdAt": "2026-12-31T16:51:51Z",
       "updatedAt": "2026-12-31T16:51:51Z"
+    },
+    {
+      "version": "2026.12.26",
+      "packageName": "OpenClaw",
+      "packageSlug": "openclaw",
+      "labels": [
+        "version",
+        "pkg:openclaw"
+      ],
+      "issueNumber": 277,
+      "title": "[v2026.12.26] [OpenClaw] Is it stable?",
+      "state": "open",
+      "url": "https://github.com/exisz/IsItStable/issues/277",
+      "createdAt": "2027-01-01T11:57:08Z",
+      "updatedAt": "2027-01-01T11:57:08Z"
     }
   ],
   "duplicates": {
