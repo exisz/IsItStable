@@ -24011,24 +24011,24 @@
     "stabilityScore": {
       "schemaVersion": "isitstable:v1",
       "baseScore": 80,
-      "score": 89,
+      "score": 92,
       "verdict": "pending",
       "votePenalty": 0,
       "evidencePenalty": 0,
-      "survivalDays": 3,
-      "survivalBonus": 9,
+      "survivalDays": 4,
+      "survivalBonus": 12,
       "curated": false,
       "curatedBonus": 0,
       "formula": {
         "baseScore": 80,
         "evidencePenalty": 0,
         "votePenalty": 0,
-        "survivalDays": 3,
+        "survivalDays": 4,
         "survivalPointsPerDay": 3,
-        "survivalCreditedDays": 3,
-        "survivalBonus": 9,
+        "survivalCreditedDays": 4,
+        "survivalBonus": 12,
         "curatedBonus": 0,
-        "score": 89
+        "score": 92
       },
       "affected": [],
       "evidence": []
@@ -35992,6 +35992,12 @@
         "number": 35595,
         "url": "https://redirect.github.com/NousResearch/hermes-agent/issues/35595",
         "title": "v0.15: /model command returns structured field list instead of human-readable message"
+      },
+      {
+        "repo": "NousResearch/hermes-official-plugins",
+        "number": 1394,
+        "url": "https://redirect.github.com/NousResearch/hermes-official-plugins/issues/1394",
+        "title": "[Weixin] ret=-3 cron push silently fails after tokenless retry (regression from v0.14)"
       }
     ],
     "stabilityScore": {
